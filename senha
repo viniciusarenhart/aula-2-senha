@@ -1,0 +1,11 @@
+import random
+
+caracteres = "+-/*!&$#?=@abcdefghijklnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"
+
+comprimento = int(input("Digite o comprimento da senha: "))
+senha = ""
+
+while lan(senha) < comprimento:
+    senha += random.choice(caracteres)
+
+print(senha)
